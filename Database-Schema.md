@@ -52,4 +52,4 @@
 
 ## `Database schema according to dbdiagrams.io`
 
-[[https://github.com/TastySatang/AuthMe/blob/main/frontend/public/schema.png]]
+[[https://i.imgur.com/7GDtgx0.png]]
