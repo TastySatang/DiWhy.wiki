@@ -1,0 +1,55 @@
+## `users`
+
+| column name | data type | details |
+| - | - | - |
+| id | integer | not null, primary key|
+| userName | string | not null|
+| email | string | not null, unique|
+| hashedPassword | string | not null|
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+
+## `projects` 
+
+| column name | data type | details |
+| - | - | - |
+| id | integer | not null, primary key| 
+| title | string | not null |
+| category | string | |
+| imgUrl | string | not null |
+| userId | integer | not null, foreign key|
+| createdAt | timestamp | not null|
+| updatedAt | timestamp | not null| 
+
+* `userId` references `users` table
+
+## `steps`
+
+| column name | data type | details |
+| - | - | - |
+| id | integer | not null, primary key| 
+| step | integer | not null |
+| instruction | string(50) | not null |
+| projectId | integer | not null |
+
+* `projectId` references `projects` table
+
+## `comments`
+
+| column name | data type | details |
+| - | - | - |
+| id | integer | not null, primary key|
+| comment | text | not null |
+| userId | integer | not null, foreign key|
+| projectId | integer | not null, foreign key| 
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null | 
+
+* `userId` references `users` table
+* `projectId` references `projects` table
+
+
+
+## `Database schema according to dbdiagrams.io`
+
+[[https://github.com/TastySatang/AuthMe/blob/main/frontend/public/schema.png]]
