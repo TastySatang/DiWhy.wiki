@@ -24,7 +24,7 @@
 | createdAt | timestamp | not null|
 | updatedAt | timestamp | not null| 
 
-* `project* has many `steps`
+* `project` has many `steps`
 * `userId` references `users` table
 
 ## `steps`
