@@ -11,7 +11,7 @@ This route takes log in information and signs the user in and logs them out.
 * `GET /api/auth/logout` Logout user
 * `POST /api/auth/signup` Signup new user
 
-** `/api/projects`
+## `/api/projects`
 
 * `GET /api/projects` Get all projects
 * `POST /api/projects` Create a new project
@@ -22,7 +22,7 @@ This route takes log in information and signs the user in and logs them out.
 * `GET /api/projects/<id>/comments` Get all comments related to a project
 * `POST /api/projects/<id>/comments` Create new comment related to a project
 
-** `/api/comments`
+## `/api/comments`
 
 * `PUT /api/comments/<id>` Updates a comment by its ID
 * `DELETE /api/comments/<id>` Deletes a comment by its ID
