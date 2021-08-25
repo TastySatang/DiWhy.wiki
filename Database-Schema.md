@@ -9,6 +9,9 @@
 | createdAt | timestamp | not null|
 | updatedAt | timestamp | not null| 
 
+* `user` has many `projects`
+* `user` has many `comments`
+
 ## `projects` 
 
 | column name | data type | details |
@@ -21,6 +24,7 @@
 | createdAt | timestamp | not null|
 | updatedAt | timestamp | not null| 
 
+* `project* has many `steps`
 * `userId` references `users` table
 
 ## `steps`
