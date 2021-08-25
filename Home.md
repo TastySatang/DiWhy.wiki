@@ -2,10 +2,17 @@
 
 Application to help you find your next worst DIY projects. Allows users to share their own projects that can be viewed and commented on by other users.
 
-## [MVP Feature List]()
-
-List of features needed for the minimum viable product
+## [API Documentation](https://github.com/TastySatang/DiWhy/wiki/API-Documentation)
+API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 ## [Database Schema](https://github.com/TastySatang/DiWhy/wiki/Database-Schema)
 
 Schema of the PostgresQL database
+
+## [MVP Feature List](https://github.com/TastySatang/DiWhy/wiki/Feature-list)
+
+List of features needed for the minimum viable product
+
+## [Frontend Routes](https://github.com/TastySatang/DiWhy/wiki/Frontend-Routes)
+
+Routes that return HTMl page that the user can interact with
