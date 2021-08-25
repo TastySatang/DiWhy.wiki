@@ -18,7 +18,6 @@ This route takes log in information and signs the user in and logs them out.
 * `GET /api/projects/<id>` Query for a single project by its id
 * `PUT /api/projects/<id>` Update a project by its id
 * `DELETE /api/projects/<id>` Delete a project by its id
-
 * `GET /api/projects/<id>/comments` Get all comments related to a project
 * `POST /api/projects/<id>/comments` Create new comment related to a project
 
