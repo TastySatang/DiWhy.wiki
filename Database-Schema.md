@@ -6,8 +6,6 @@
 | userName | string | not null|
 | email | string | not null, unique|
 | hashedPassword | string | not null|
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
 
 ## `projects` 
 
