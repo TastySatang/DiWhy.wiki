@@ -32,7 +32,7 @@
 | column name | data type | details |
 | - | - | - |
 | id | integer | not null, primary key| 
-| step | integer | not null |
+| index | integer | not null |
 | instruction | string(50) | not null |
 | projectId | integer | not null |
 
