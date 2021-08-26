@@ -33,7 +33,7 @@
 | - | - | - |
 | id | integer | not null, primary key| 
 | index | integer | not null |
-| instruction | string(50) | not null |
+| instruction | string | not null |
 | projectId | integer | not null |
 
 * `projectId` references `projects` table
