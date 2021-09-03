@@ -56,4 +56,4 @@
 
 ## `Database schema according to dbdiagrams.io`
 
-[[https://i.imgur.com/7GDtgx0.png]]
+[[https://github.com/TastySatang/DiWhy/blob/main/gs/wiki/dbschema2.png]]
