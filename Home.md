@@ -19,4 +19,4 @@ Routes that return HTML page that users can interact with
 
 ## [Initial Wireframes](https://github.com/TastySatang/DiWhy/wiki/Initial-Wireframe)
 
-For reference when building the app
+For Basic reference when building the app
