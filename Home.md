@@ -15,4 +15,8 @@ List of features needed for the minimum viable product
 
 ## [Frontend Routes](https://github.com/TastySatang/DiWhy/wiki/Frontend-Routes)
 
-Routes that return HTMl page that the user can interact with
+Routes that return HTML page that users can interact with
+
+## [Initial Wireframes](https://github.com/TastySatang/DiWhy/wiki/Initial-Wireframe)
+
+For reference when building the app
